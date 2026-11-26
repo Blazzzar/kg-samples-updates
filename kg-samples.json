@@ -1,0 +1,24 @@
+{
+	"name": "KG Samples",
+	"slug": "kg-samples",
+	"homepage": "https://github.com/Blazzzar/kg-samples",
+	"channels": {
+		"beta": {
+			"version": "0.1.0-beta.1",
+			"requires": "5.5",
+			"tested": "6.8",
+			"requires_php": "7.4",
+			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.1.zip",
+			"sections": {
+				"changelog": "<h4>0.1.0-beta.1</h4><p>First build as a plugin: the private sample libraries at /samples/ (front page plus one long page per library), with a password-only login, one password per person, and a settings screen for people, libraries and settings.</p>"
+			}
+		}
+	},
+	"releases": [
+		{
+			"version": "0.1.0-beta.1",
+			"released": "2026-11-26",
+			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.1.zip"
+		}
+	]
+}
