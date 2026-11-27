@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/kg-samples",
 	"channels": {
 		"beta": {
-			"version": "0.1.0-beta.3",
+			"version": "0.1.0-beta.4",
 			"requires": "5.5",
 			"tested": "6.8",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.3.zip",
+			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.4.zip",
 			"sections": {
-				"changelog": "<h4>0.1.0-beta.3</h4><p>Adds a library switcher. On a library's page, the library's name at the top left is now a small menu listing every library, so you can go straight from one to another without the front page.</p>"
+				"changelog": "<h4>0.1.0-beta.4</h4><p>Adds Find and compare, a new page at /samples/find/ that works across every library at once. It has three parts.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.1.0-beta.4",
+			"released": "2026-11-27",
+			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.4.zip"
+		},
 		{
 			"version": "0.1.0-beta.3",
 			"released": "2026-11-26",
