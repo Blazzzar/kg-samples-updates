@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/kg-samples",
 	"channels": {
 		"beta": {
-			"version": "0.1.0-beta.6",
+			"version": "0.1.0-beta.7",
 			"requires": "5.5",
 			"tested": "6.8",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.6.zip",
+			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.7.zip",
 			"sections": {
-				"changelog": "<h4>0.1.0-beta.6</h4><p>- The plugin's version number now shows in small print on every signed-in page: after \"Sign out\" on the front page and at the foot of the left column of each library page, and at the bottom of Find and compare. The sign-in page does not show it.</p>"
+				"changelog": "<h4>0.1.0-beta.7</h4><p>- Categories. A library can now belong to a category, such as \"Vinyl and craft materials\". When the libraries are in more than one category, the front page lists them under category headings, and the menu at the top left of a library page has the same headings. The Who has what table names each library's category too.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.1.0-beta.7",
+			"released": "2026-12-05",
+			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.7.zip"
+		},
 		{
 			"version": "0.1.0-beta.6",
 			"released": "2026-11-28",
@@ -34,11 +39,6 @@
 			"version": "0.1.0-beta.3",
 			"released": "2026-11-26",
 			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.3.zip"
-		},
-		{
-			"version": "0.1.0-beta.2",
-			"released": "2026-11-26",
-			"download_url": "https://blazzzar.github.io/kg-samples-updates/zips/kg-samples-v0.1.0-beta.2.zip"
 		}
 	]
 }
